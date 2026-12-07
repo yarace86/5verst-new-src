@@ -1,0 +1,11 @@
+@import 'blocks.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    html {
+        @apply text-5v-text text-base 2xl:text-lg;
+    }
+}

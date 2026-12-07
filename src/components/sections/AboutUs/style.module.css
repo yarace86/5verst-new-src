@@ -1,0 +1,24 @@
+.list {
+  @apply flex gap-9 mt-6 flex-col xl:flex-row;
+}
+
+.card {
+  @apply flex rounded-tl-xl rounded-bl-xl overflow-hidden bg-5v-light-gray;
+}
+
+.cardImage {
+  @apply object-cover;
+}
+
+.cardTextBlock {
+  @apply flex flex-col justify-between gap-y-4 py-6 pl-3 pr-6;
+}
+
+.cardTitle {
+  @apply sm:text-lg md:text-2xl;
+}
+
+.cardText {
+  @apply mt-4 lg:text-sm;
+}
+

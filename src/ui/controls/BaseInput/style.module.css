@@ -1,0 +1,11 @@
+.input {
+    @apply border mt-1 block w-full shadow-sm rounded-md px-3 py-1 outline-none transition-colors;
+}
+
+.input:disabled {
+    @apply opacity-60 cursor-not-allowed;
+}
+
+.primary {
+    @apply border-gray-300 focus:border-blue-steel;
+}
